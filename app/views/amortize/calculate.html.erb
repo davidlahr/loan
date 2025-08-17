@@ -1,0 +1,21 @@
+
+<%#= render "form" %>
+<!---->
+<div>
+Loan Amount: <%= @params[:amount] %>
+</div>
+<div>
+Interest Rate: <%= @params[:interest_rate] %>
+</div>
+<div>
+Term/Months: <%= @params[:term] %>
+</div>
+
+<div>   
+<%= "Payment: #{@payment}" %>
+</div>
+
+<div>
+
+<%= link_to "New Loan", root_path %>
+</div>

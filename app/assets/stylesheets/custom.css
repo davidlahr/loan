@@ -1,0 +1,140 @@
+body{
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.5;
+     margin-left: 20%;
+    margin-right: 20%;
+}
+
+table {
+  display: table;
+  border-spacing: 2px;
+  border-collapse: separate;
+  border-collapse: collapse;
+  box-sizing: border-box;
+  text-indent: 0;
+  text-align: center;
+  width: 100%;
+  margin-left: 0%;
+  margin-right: 0%;
+  
+  
+}
+
+
+tbody tr:nth-child(odd) {
+  background-color:aliceblue;
+}
+
+
+
+th, td{
+    border: 1px solid black;
+    padding: 8px;
+}
+
+thead th {
+  width: 25%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-areas: 
+  'loan1 loan2'
+  'table table';
+}
+
+.box {
+    
+    border-style: solid;
+    border-width: .5px ;
+    
+    padding: 5%;
+    margin: 0%;
+}
+
+.box2 {
+    text-align: center;
+    background-color: aliceblue;
+    border-style: solid;
+    border-width: .5px ;
+    border-left-width: 0;
+    padding: 5%;
+    margin: 0%;
+}
+
+.input{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 7px;
+    font-size: medium;
+    
+}
+
+
+
+.input:focus {
+  background-color: lightblue;
+}
+
+.label{
+    font-size:10pt;
+    font-weight: bold;
+}
+
+#special{
+    margin-bottom: 0%;
+    margin-top: 20%;
+}
+
+#special2{
+    margin-top: 0%;
+}
+
+.button {
+  background-color: #008CBA; /* Blue */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 4px;
+  margin-top: 15px;
+  /* margin-bottom: 5px; */
+}
+
+.button {
+  transition-duration: 0.4s;
+}
+
+.button:hover {
+  background-color:rgb(114, 188, 231)  ; /* Green */
+  color: white;
+}
+
+.button2 {
+  background-color: #00ba22; /* Blue */
+  border: none;
+  color: white;
+  padding: 12.5px 29px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 4px;
+  margin-top: 15px;
+  /* margin-bottom: 5px; */
+}
+
+.button2 {
+  transition-duration: 0.4s;
+}
+
+.button2:hover {
+  background-color:rgb(114, 231, 120)  ; /* Green */
+  color: white;
+}

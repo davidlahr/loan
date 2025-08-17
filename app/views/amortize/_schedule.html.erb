@@ -1,0 +1,23 @@
+ <h3>Amortization Schedule</h3>
+ <table>
+    <thead>
+    <tr>
+        <th> Payment </th>
+        <th> Principle </th>
+        <th> Interest </th>
+        <th> Balance After Payment </th>
+    </tr>
+    </thead>
+    <tbody>
+        <% @schedules.each do |schedule| %>
+        <tr>
+            <td><%= schedule[3] %></td> 
+            <td><%= number_to_currency schedule[1] %></td>
+            <td><%= number_to_currency schedule[0] %></td>
+            <td><%= number_to_currency schedule[2] %></td>
+
+        </tr>
+    
+    <% end %>
+    </tbody>
+ </table>

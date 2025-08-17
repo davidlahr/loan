@@ -1,0 +1,22 @@
+
+
+<div>
+    <p id="special">   
+        Monthly Payment 
+    </p>
+    <h1 id="special2">
+        
+            <%= number_to_currency @payment %>
+        
+        
+    </h1>
+
+    <p>
+        Total Interest: <%= number_to_currency @interest_total %>
+    </p>
+    <p>
+        Total Principal: <%= number_to_currency @loan_total %>
+    </p>
+
+</div>
+

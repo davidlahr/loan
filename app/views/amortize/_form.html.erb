@@ -1,0 +1,51 @@
+<%= link_to "New Loan", root_path %>
+
+<div class="container">
+  <div class= "box", style="grid-area: loan1;">
+
+    <%= form_with url: "payments", method: :get do |form| %>
+    <div>
+      <%= form.label :amount, "Loan Amount $ :", class: 'label' %>
+      <%= form.number_field :amount, class: 'input' ,value: if params then params[:amount] else "30000" end  %>
+      </div>
+
+    <div>
+      <%= form.label :interest_rate, "Interest Rate %:", class: 'label' %>
+      <%= form.number_field :interest_rate, class: 'input', step: :any, value: if params then params[:interest_rate] else ".05" end %>
+    </div>
+
+    <div>
+      <%= form.label :term, "Term in months:", class: 'label' %>
+      <%= form.number_field :term,class: 'input' , value: if params then params[:term] else "60" end %>
+    </div>
+
+
+    <div>
+      <%= turbo_frame_tag "payment" do %>
+        <%= form.submit "Calculate", class: 'button' %>
+      <% end %>
+        <%= link_to "New Loan", root_path, class: 'button2' %>
+     </div>
+    <% end %>
+  </div>
+
+  <div class="box2" style="grid-area: loan2;">
+  <%= turbo_frame_tag "payment" do %>
+    <% render "calculate1" %>
+  <% end %>
+  </div>
+  
+</div>
+
+
+  <% if @schedules.any? %>
+  <div id="table-center" style="grid-area: table;">
+    <%= turbo_frame_tag "payment" do %>
+      <% render "schedule" %>
+    <% end %>
+  </div>
+
+
+  
+<% end %>
+
